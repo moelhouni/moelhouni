@@ -1,5 +1,10 @@
 <img src="assets/banner.svg" width="100%" alt="Mohamed Elhouni" />
 
+<p align="center">
+  <a href="https://committers.top/libya_private"><img src="https://user-badge.committers.top/libya_private/moelhouni.svg" alt="committers.top rank" /></a>
+  <img src="https://komarev.com/ghpvc/?username=moelhouni&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
+
 ---
 
 ### About
