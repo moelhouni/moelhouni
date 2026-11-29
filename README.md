@@ -21,7 +21,19 @@ Most of my recent work has been business platforms, admin dashboards and online 
 ### Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,react,vue,ts,js,tailwind,figma,git,github,vscode&perline=6" />
+  <img src="https://skillicons.dev/icons?i=php" height="48" alt="php" />
+  <img src="https://skillicons.dev/icons?i=laravel" height="48" alt="laravel" />
+  <img src="https://skillicons.dev/icons?i=mysql" height="48" alt="mysql" />
+  <img src="https://skillicons.dev/icons?i=react" height="48" alt="react" />
+  <img src="https://skillicons.dev/icons?i=vue" height="48" alt="vue" />
+  <img src="https://skillicons.dev/icons?i=ts" height="48" alt="ts" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=js" height="48" alt="js" />
+  <img src="https://skillicons.dev/icons?i=tailwind" height="48" alt="tailwind" />
+  <img src="https://skillicons.dev/icons?i=figma" height="48" alt="figma" />
+  <img src="https://skillicons.dev/icons?i=git" height="48" alt="git" />
+  <img src="https://skillicons.dev/icons?i=github" height="48" alt="github" />
+  <img src="https://skillicons.dev/icons?i=vscode" height="48" alt="vscode" />
 </p>
 
 ---
