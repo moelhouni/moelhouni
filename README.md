@@ -14,16 +14,7 @@ Most of my recent work has been business platforms, admin dashboards and online 
 
 ### What I Do
 
-<table>
-  <tr>
-    <td><img src="assets/fullstack.svg" alt="Full-Stack Web Apps" /></td>
-    <td><img src="assets/platforms.svg" alt="Platforms & Dashboards" /></td>
-  </tr>
-  <tr>
-    <td><img src="assets/uiux.svg" alt="UI / UX Design" /></td>
-    <td><img src="assets/integrations.svg" alt="Integrations & Real-time" /></td>
-  </tr>
-</table>
+<img src="assets/services.svg" width="100%" alt="Full-Stack Web Apps, Platforms & Dashboards, UI / UX Design, Integrations & Real-time" />
 
 ---
 
