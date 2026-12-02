@@ -47,5 +47,4 @@ Most of my recent work has been business platforms, admin dashboards and online 
 
 <p align="center">
   <a href="https://www.linkedin.com/in/moelhouni"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="moelhouni020@gmail.com"><img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://www.windowsnoticias.com/wp-content/uploads/2024/04/Como-cambiar-tu-direccion-de-Gmail-sin-crear-una-nueva-cuenta-1200x800.jpg)" /></a>
 </p>
