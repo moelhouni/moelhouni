@@ -47,5 +47,5 @@ Most of my recent work has been business platforms, admin dashboards and online 
 
 <p align="center">
   <a href="https://www.linkedin.com/in/moelhouni"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:moelhouni020@gmail.com"><img src="assets/gmail.svg" alt="Gmail" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&to=moelhouni020@gmail.com"><img src="assets/gmail.svg" alt="Gmail" /></a>
 </p>
