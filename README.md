@@ -43,12 +43,6 @@ Most of my recent work has been business platforms, admin dashboards and online 
 
 ---
 
-### Activity
-
-<img src="profile-3d-contrib/profile-season-animate.svg" width="100%" alt="3D contribution graph" />
-
----
-
 ### Find Me
 
 <p align="center">
