@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Mohamed Elhouni" />
+<img src="assets/banner.webp" width="100%" alt="Mohamed Elhouni (Detchh)" />
 
 <p align="center">
   <a href="https://committers.top/libya_private"><img src="https://user-badge.committers.top/libya_private/moelhouni.svg" alt="committers.top rank" /></a>
